@@ -44,6 +44,7 @@ WanPhys 的独立运行资产仓库。完整的机器人、模型或场景各自
 | [`kinova_gen3/`](kinova_gen3/README.md) | 8 个 Gen3 DAE 网格位于 `meshes/`，附上游 LICENSE |
 | [`new_largecity/`](new_largecity/README.md) | 城市洪水示例 OBJ/MTL 与调色板贴图；3 个输入 |
 | [`skybox/`](skybox/README.md) | 天空盒 JPEG；3 个输入 |
+| [`male_t_shirt/`](male_t_shirt/README.md) | 双机械臂叠衣服使用的原始/加密 OBJ、材质和纹理；4 个输入 |
 
 每个包提供自己的 README 和 `inventory.json`。清单只登记本包实际输入的大小和 SHA-256，不把历史来源清单当成当前完整性证明。若模型原来就存在缺失依赖或无效文件，包内 README 会继续说明；按模型拆包不是修复这些内容。
 

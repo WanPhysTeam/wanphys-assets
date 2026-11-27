@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "package": "male_t_shirt",
+  "source": {
+    "repository": "https://github.com/WanPhysTeam/WanPhys",
+    "original_revision": "4ef018caab50861ccd8ddad9bc793e42000c2a7b",
+    "dense_revision": "e58ac11517e8869a0a34dd88716b99b222b7d3a4",
+    "path": "wanphys/assets/Male_T-Shirt",
+    "source_commit_author": "yiyang-zju",
+    "transformations": [
+      "Original and dense OBJ geometry and the logo PNG are byte-identical to the source commits.",
+      "MTL map_Kd references use zju_logo_white_bg.png, the same texture used explicitly by the demo, instead of the absent tshirt_diffuse.png."
+    ]
+  },
+  "licensing": "Original model and logo redistribution terms are not specified by the source files. The source repository code license does not establish an asset license. See README.md.",
+  "files": [
+    {
+      "file": "Male_T-Shirt.obj",
+      "bytes": 3097862,
+      "sha256": "bc4dd0d54b0f77641744f8abe7d23aaa229ab218fa515705160346fb7320b1be"
+    },
+    {
+      "file": "Male_T-Shirt_dense.obj",
+      "bytes": 4397429,
+      "sha256": "8cf70c7832a075bc840ab3ea523c8b3a6d5d6975042931049fc3c2a44b4d8d66"
+    },
+    {
+      "file": "Male_T-Shirt.mtl",
+      "bytes": 489,
+      "sha256": "b5d20f31e3ffb9434986c1ce7f3688f7fc55d0db68cc7f041937dc8602d7ace0"
+    },
+    {
+      "file": "zju_logo_white_bg.png",
+      "bytes": 182619,
+      "sha256": "e1328b0fc3d0d2121ab9d2811a73cdc526a0fd68fb6337398a62b50d255fb8c8"
+    }
+  ]
+}
