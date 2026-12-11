@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "package": "fluid_particle_science_experiments/fluid_particle_surface_tension",
+  "source": {
+    "local_source": "wanphys/assets/fluid_particle_science_experiments/fluid_particle_surface_tension/trajectory",
+    "original_example_relative_path": "assets/fluid_particle_surface_tension/trajectory"
+  },
+  "release_status": "review_pending",
+  "files": [
+    {
+      "file": "trajectory/manifest.json",
+      "bytes": 1366,
+      "sha256": "8f6805f7d8cbd5a9e05400fc3d89713af3a925ae28a497caa44dc480490dbdc9"
+    },
+    {
+      "file": "trajectory/trajectory.npz",
+      "bytes": 25510,
+      "sha256": "f6b91feadf74a4ba9a380ebb6d45404a0321c749ea8e4d6953383d329d36f47e"
+    }
+  ]
+}

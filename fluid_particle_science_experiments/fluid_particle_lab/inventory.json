@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "package": "fluid_particle_science_experiments/fluid_particle_lab",
+  "source": {
+    "local_source": "wanphys/assets/fluid_particle_science_experiments/fluid_particle_lab",
+    "original_example_relative_path": "assets/shared/background"
+  },
+  "release_status": "review_pending",
+  "files": [
+    {
+      "file": "lab_neo_test.usdc",
+      "bytes": 69990071,
+      "sha256": "726b72b467fc25affa9adf0d21bf8f0ebf2be081aabea2617bd32c1bc21bb005"
+    }
+  ]
+}
