@@ -1,0 +1,65 @@
+{
+  "schema_version": "wanphys.multi_robot_trajectory.v1",
+  "array_file": "trajectory.npz",
+  "sample_rate": 120.0,
+  "start_time": 0.0,
+  "duration": 16.666666666666668,
+  "sample_count": 2001,
+  "units": {
+    "length": "meter",
+    "angle": "radian",
+    "time": "second"
+  },
+  "robots": [
+    {
+      "id": "arm_00",
+      "robot_name": "fr3_virtual_continuous_wrist",
+      "urdf_path": "../../fluid_particle_fr3/franka_emika_panda/urdf/fr3_franka_hand_virtual_continuous_wrist.urdf",
+      "urdf_sha256": "b5e3f6c3fb6f0da9e37c9dcc445adf423b3567647e443a3ef349567ce82b4199",
+      "base_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "robot_scale": 1.0,
+      "joint_names": [
+        "fr3_joint1",
+        "fr3_joint2",
+        "fr3_joint3",
+        "fr3_joint4",
+        "fr3_joint5",
+        "fr3_joint6",
+        "fr3_joint7",
+        "fr3_finger_joint1",
+        "fr3_finger_joint2"
+      ],
+      "joint_types": [
+        "revolute",
+        "revolute",
+        "revolute",
+        "revolute",
+        "revolute",
+        "revolute",
+        "continuous",
+        "prismatic",
+        "prismatic"
+      ],
+      "joint_q_array": "robot_000_joint_q",
+      "joint_qd_array": "robot_000_joint_qd"
+    }
+  ],
+  "events": []
+}

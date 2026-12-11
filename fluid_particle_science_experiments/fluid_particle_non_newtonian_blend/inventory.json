@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "package": "fluid_particle_science_experiments/fluid_particle_non_newtonian_blend",
+  "source": {
+    "local_source": "wanphys/assets/fluid_particle_science_experiments/fluid_particle_non_newtonian_blend/assets",
+    "original_example_relative_path": "assets/fluid_particle_non_newtonian_blend/assets"
+  },
+  "release_status": "review_pending",
+  "files": [
+    {
+      "file": "assets/ex2_beaker.usdc",
+      "bytes": 2220605,
+      "sha256": "cd719a1162bbf48a83130a686c9503e9c58b7aba023bfabdbc5e6d91aa758c14"
+    },
+    {
+      "file": "assets/ex2_propeller.usdc",
+      "bytes": 441806,
+      "sha256": "e97156bf579834725a887d579a51107c7d7a3203dc0045c05dd04f0149f85429"
+    },
+    {
+      "file": "assets/manifest.json",
+      "bytes": 1421,
+      "sha256": "98babf7dfd487d628538586198c4ff5aaf7ae3b28245d11dedb6874148e18f27"
+    },
+    {
+      "file": "assets/trajectory.npz",
+      "bytes": 43527,
+      "sha256": "38066cc988ba9775db0e5e5ac93de4dd30b174253abe49fd727f22144ba9cd58"
+    }
+  ]
+}

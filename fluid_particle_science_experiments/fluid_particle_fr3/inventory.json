@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "package": "fluid_particle_science_experiments/fluid_particle_fr3",
+  "source": {
+    "local_source": "wanphys/assets/fluid_particle_science_experiments/fluid_particle_fr3/franka_emika_panda",
+    "original_example_relative_path": "assets/shared/franka_emika_panda",
+    "repository": "https://github.com/frankarobotics/franka_description",
+    "revision": "d9841cfbb3e80cc51dbd0d2f04bdae636ec53bb1",
+    "license_file": "franka_emika_panda/LICENSE"
+  },
+  "release_status": "review_pending",
+  "files": [
+    {
+      "file": "franka_emika_panda/LICENSE",
+      "bytes": 13162,
+      "sha256": "f048c20aac4c6e7ca76d9c0e1fb891485d48813a52750913d1b3ee1b1a96af55"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link0.stl",
+      "bytes": 10084,
+      "sha256": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link1.stl",
+      "bytes": 15084,
+      "sha256": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link2.stl",
+      "bytes": 15084,
+      "sha256": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link3.stl",
+      "bytes": 15084,
+      "sha256": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link4.stl",
+      "bytes": 15084,
+      "sha256": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link5.stl",
+      "bytes": 15084,
+      "sha256": "dd17e688c7870e722283525879643d53a74c0024d328b0e14b034b54c8b6c31a"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link6.stl",
+      "bytes": 10084,
+      "sha256": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/collision/link7.stl",
+      "bytes": 10084,
+      "sha256": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link0.dae",
+      "bytes": 7079719,
+      "sha256": "3c52a112d1610d645934945b80ea8d9bb3d1635f345098480a33a537bd43224e"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link1.dae",
+      "bytes": 906843,
+      "sha256": "5c5846eabc714aefc82ef051a4d09c4fc1c092bca6258b1290227345dd217fcb"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link2.dae",
+      "bytes": 921715,
+      "sha256": "90a1bd38abdc53d0141719cd8e040f788db337b768a845bb6d53c5c52590498f"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link3.dae",
+      "bytes": 2475274,
+      "sha256": "1c7a2a8124e39ad07096c0cce8461b0e650f6752900cfd777bf87c181e81749b"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link4.dae",
+      "bytes": 2533228,
+      "sha256": "dd134cf13cdaced2b67739e4d9fe2ca011cc533936397d9f6303fc740424e2a2"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link5.dae",
+      "bytes": 3259292,
+      "sha256": "cbcabd369e044eba3f1c2cab84b9ed2ebc1b2f424c6104ad9c5d7410e92fabfe"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link6.dae",
+      "bytes": 5252660,
+      "sha256": "907b16fea84931f4881174234065bb647700abf105b432c3ff65360e0ad5cf8b"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_arms/fr3/visual/link7.dae",
+      "bytes": 4243523,
+      "sha256": "b9d05ac502ff269b1323705de811d07a8eb9920ce711b32ee0497bf16b74989b"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_ee/franka_hand_white/collision/hand.stl",
+      "bytes": 10084,
+      "sha256": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_ee/franka_hand_white/visual/finger.dae",
+      "bytes": 52371,
+      "sha256": "12c7bc9b55ffd0d1d0e3442d3e213ecc4fbebbced15259a20195af464f871fcd"
+    },
+    {
+      "file": "franka_emika_panda/meshes/robot_ee/franka_hand_white/visual/hand.dae",
+      "bytes": 550371,
+      "sha256": "1b50601d3157f810176aba6db7164d6bdb4ec8b6546a8a725baba2fa2a21c58a"
+    },
+    {
+      "file": "franka_emika_panda/urdf/fr3_franka_hand.urdf",
+      "bytes": 16164,
+      "sha256": "be5b1216bcbd12204bb07f77c1af571e427bb53ff423c5407a7dcfd30712f8c7"
+    },
+    {
+      "file": "franka_emika_panda/urdf/fr3_franka_hand_virtual_continuous_wrist.urdf",
+      "bytes": 13592,
+      "sha256": "b5e3f6c3fb6f0da9e37c9dcc445adf423b3567647e443a3ef349567ce82b4199"
+    }
+  ]
+}

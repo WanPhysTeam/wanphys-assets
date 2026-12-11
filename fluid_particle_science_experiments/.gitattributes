@@ -1,0 +1,13 @@
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.usdc filter=lfs diff=lfs merge=lfs -text
+*.dae filter=lfs diff=lfs merge=lfs -text
+*.stl filter=lfs diff=lfs merge=lfs -text
+
+# The inventories and trajectories verify the original input bytes.
+*.urdf -text whitespace=cr-at-eol
+manifest.json -text whitespace=cr-at-eol
+LICENSE -text whitespace=cr-at-eol
+
+README.md text eol=lf
+inventory.json text eol=lf
+.gitattributes text eol=lf

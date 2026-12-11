@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "package": "fluid_particle_science_experiments/fluid_particle_boyancy",
+  "source": {
+    "local_source": "wanphys/assets/fluid_particle_science_experiments/fluid_particle_boyancy",
+    "original_example_relative_path": "assets/fluid_particle_boyancy"
+  },
+  "release_status": "review_pending",
+  "files": [
+    {
+      "file": "assets/tank/fishtank_bottom.usdc",
+      "bytes": 7516,
+      "sha256": "656754dbe4048a608e9f99da88d84e7ca9e3dc19c83b834b7f0893b817e07cf4"
+    },
+    {
+      "file": "assets/tank/fishtank_glasses_neo.usdc",
+      "bytes": 15028,
+      "sha256": "12f241c35c92a4dee9079b27f0d41f4e308a147c57a5d567d357c271963fde31"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 1452,
+      "sha256": "dfb4c63484d2b507af7fd02c362509c4e035ff9e80795f451f24f6aa0c2df770"
+    },
+    {
+      "file": "trajectory.npz",
+      "bytes": 89059,
+      "sha256": "27aed97fc4c962a4e00f783c705f6d68d9215bb7751b490f41abc092cab3fa2c"
+    }
+  ]
+}
